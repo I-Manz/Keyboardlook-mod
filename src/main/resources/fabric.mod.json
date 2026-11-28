@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "keyboardlook",
+	"version": "${version}",
+	"name": "Keyboard Look",
+	"description": "Look around with the keyboard instead of the mouse. Remappable keys (default J/L/I/K) and an adjustable turn speed.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/keyboardlook/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.keyboardlook.client.KeyboardLookClient"
+		],
+		"modmenu": [
+			"dev.keyboardlook.client.ModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"recommends": {
+		"cloth-config": "*",
+		"modmenu": "*"
+	}
+}
