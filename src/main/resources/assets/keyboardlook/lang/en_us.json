@@ -1,0 +1,15 @@
+{
+	"key.category.keyboardlook.main": "Keyboard Look",
+	"key.keyboardlook.look_left": "Look Left",
+	"key.keyboardlook.look_right": "Look Right",
+	"key.keyboardlook.look_up": "Look Up",
+	"key.keyboardlook.look_down": "Look Down",
+
+	"config.keyboardlook.title": "Keyboard Look Settings",
+	"config.keyboardlook.category.general": "General",
+	"config.keyboardlook.speed": "Turn speed",
+	"config.keyboardlook.speed.tooltip": "How fast the camera turns while a look key is held, in degrees per second.",
+	"config.keyboardlook.speed.value": "%s °/s",
+	"config.keyboardlook.invert_y": "Invert vertical look",
+	"config.keyboardlook.invert_y.tooltip": "Swap the up and down keys."
+}
