@@ -51,7 +51,7 @@ public class KeyboardLookClient implements ClientModInitializer {
 	private static void onEndTick(Minecraft client) {
 		LocalPlayer player = client.player;
 		// Only turn while actually playing (no inventory, chat, pause menu...).
-		if (player == null || client.screen != null) {
+		if (player == null || client.gui.screen() != null) {
 			return;
 		}
 
